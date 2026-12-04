@@ -2,17 +2,17 @@ class HarnessAssetManager < Formula
   desc "Local app and browser UI for universal skill management across agent harnesses"
   homepage "https://github.com/execsumo/harness-asset-manager"
   license "MIT"
-  version "0.5.23"
+  version "0.6.0"
   preserve_rpath
 
   on_arm do
-    url "https://github.com/execsumo/harness-asset-manager/releases/download/v0.5.23/harness-asset-manager-v0.5.23-darwin-arm64.tar.gz"
-    sha256 "3c9ba876a73abf47c53b2fe7537184fab4eff77630f77de56c7afe15082886b1"
+    url "https://github.com/execsumo/harness-asset-manager/releases/download/v0.6.0/harness-asset-manager-v0.6.0-darwin-arm64.tar.gz"
+    sha256 "c9142c33d2e7810b5379ac4894dad76833c15efbee21e3f59ef186acc5b92716"
   end
 
   on_intel do
-    url "https://github.com/execsumo/harness-asset-manager/releases/download/v0.5.23/harness-asset-manager-v0.5.23-darwin-x64.tar.gz"
-    sha256 "d0c5f3609105e959feb00e4c4d2bef6beabc6ea97aa697a66ac81057372cc619"
+    url "https://github.com/execsumo/harness-asset-manager/releases/download/v0.6.0/harness-asset-manager-v0.6.0-darwin-x64.tar.gz"
+    sha256 "5dd4aa319ada8a1d6dddf1a9ad806e5d27ebb7326c16f1ac6fd45d1570f5a93a"
   end
 
   def install
@@ -31,6 +31,6 @@ class HarnessAssetManager < Formula
 
   test do
     output = shell_output("#{bin}/harnessam --version")
-    assert_match "0.5.23", output
+    assert_match "0.6.0", output
   end
 end
