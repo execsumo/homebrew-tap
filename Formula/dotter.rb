@@ -1,8 +1,8 @@
 class Dotter < Formula
   desc "Deliberately boring dotfiles manager: plain bash, git, and symlinks"
   homepage "https://github.com/execsumo/dotter"
-  url "https://github.com/execsumo/dotter/archive/refs/tags/v1.0.1.tar.gz"
-  sha256 "23143b7b0bc44b8aac1c296285baf1946229561b321bb2cb115790ed88b6fb5e"
+  url "https://github.com/execsumo/dotter/archive/refs/tags/v1.0.2.tar.gz"
+  sha256 "d4c6a9d5287f7719cf301a069eaac3cdcad4b6ca0634411f106f44e418ab0d0f"
   license "MIT"
 
   depends_on "git"
