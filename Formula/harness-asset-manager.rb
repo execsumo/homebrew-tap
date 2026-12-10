@@ -6,13 +6,13 @@ class HarnessAssetManager < Formula
   preserve_rpath
 
   on_arm do
-    url "https://github.com/execsumo/harness-asset-manager/releases/download/v0.7.0/harness-asset-manager-v0.6.1-darwin-arm64.tar.gz"
-    sha256 "44548bbddc31d7afd036be94a1eeff37690a4fcf9702fef8c886f4dafc6d2b97"
+    url "https://github.com/execsumo/harness-asset-manager/releases/download/v0.7.0/harness-asset-manager-v0.7.0-darwin-arm64.tar.gz"
+    sha256 "4c9cee5cf8ea38b2fa5fbe2279b9203d981cceca645507615a68571af2eba733"
   end
 
   on_intel do
-    url "https://github.com/execsumo/harness-asset-manager/releases/download/v0.7.0/harness-asset-manager-v0.6.1-darwin-x64.tar.gz"
-    sha256 "1ffd8e141e26b1c20ee3c360c5c3568809bb9d946c9261da05f94fc79655e47a"
+    url "https://github.com/execsumo/harness-asset-manager/releases/download/v0.7.0/harness-asset-manager-v0.7.0-darwin-x64.tar.gz"
+    sha256 "da6ca44582db851ec969bc9d6baafca3f0facfd1305f0747ceead03cc9048f67"
   end
 
   def install
