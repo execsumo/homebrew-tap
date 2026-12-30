@@ -2,30 +2,30 @@ class HarnessAssetManager < Formula
   desc "Local app and browser UI for universal skill management across agent harnesses"
   homepage "https://github.com/execsumo/harness-asset-manager"
   license "MIT"
-  version "0.7.6"
+  version "0.7.7"
   preserve_rpath
 
   on_macos do
     on_arm do
-      url "https://github.com/execsumo/harness-asset-manager/releases/download/v0.7.6/harness-asset-manager-v0.7.6-darwin-arm64.tar.gz"
-      sha256 "144786079efb0ca156282f6e6d16a13bcb9692fcf020cd28aa2e77c350b6f115"
+      url "https://github.com/execsumo/harness-asset-manager/releases/download/v0.7.7/harness-asset-manager-v0.7.7-darwin-arm64.tar.gz"
+      sha256 "6695eba22015a8ffd69c2a73124c2fd026e656d3b519f5d69e8918e49a8928ef"
     end
 
     on_intel do
-      url "https://github.com/execsumo/harness-asset-manager/releases/download/v0.7.6/harness-asset-manager-v0.7.6-darwin-x64.tar.gz"
-      sha256 "d2362e7b0156f5a21a1e79c7d98b23d4739dcafdec01c1b42ec2e5aa7bdec718"
+      url "https://github.com/execsumo/harness-asset-manager/releases/download/v0.7.7/harness-asset-manager-v0.7.7-darwin-x64.tar.gz"
+      sha256 "7db3b1fa8766e06854c765d0d4b24cd6c31e43f374049e443b588831591e6fee"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/execsumo/harness-asset-manager/releases/download/v0.7.6/harness-asset-manager-v0.7.6-linux-arm64.tar.gz"
-      sha256 "213a4cf8296c22efb7817f89afa84e22a14d13734c39d97edb89f67339b73de4"
+      url "https://github.com/execsumo/harness-asset-manager/releases/download/v0.7.7/harness-asset-manager-v0.7.7-linux-arm64.tar.gz"
+      sha256 "8e666b6193449bbc273d2eebbe7b778df2b806527cdfada156094cb489482b10"
     end
 
     on_intel do
-      url "https://github.com/execsumo/harness-asset-manager/releases/download/v0.7.6/harness-asset-manager-v0.7.6-linux-x64.tar.gz"
-      sha256 "352acb2fdfcc1c0e92a125ae9071e17f9e3f285322dd6099bea6af0b00ea34e9"
+      url "https://github.com/execsumo/harness-asset-manager/releases/download/v0.7.7/harness-asset-manager-v0.7.7-linux-x64.tar.gz"
+      sha256 "08ec1f6cbfad032493de373282c08160dfb8f74a74f472daf8e6d4b399b0c49a"
     end
   end
 
@@ -47,8 +47,8 @@ class HarnessAssetManager < Formula
 
   test do
     output = shell_output("#{bin}/ham --version")
-    assert_match "0.7.6", output
+    assert_match "0.7.7", output
     alias_output = shell_output("#{bin}/harnessam --version")
-    assert_match "0.7.6", alias_output
+    assert_match "0.7.7", alias_output
   end
 end
